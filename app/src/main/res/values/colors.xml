@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#121212</color>
+    <color name="bar">#0D0D0D</color>
+    <color name="panel">#1E1E1E</color>
+    <color name="console">#101010</color>
+    <color name="text">#E0E0E0</color>
+    <color name="muted">#9E9E9E</color>
+    <color name="accent">#69F0AE</color>
+    <color name="ic_launcher_background">#1B5E20</color>
+</resources>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">مشغّل بايثون</string>
+
+    <string name="act_pick">السكربت ▾</string>
+    <string name="act_run">تشغيل ▶</string>
+    <string name="act_stop">إيقاف ■</string>
+    <string name="act_browser">المتصفح</string>
+    <string name="act_files">النتائج</string>
+    <string name="act_edit">تعديل</string>
+    <string name="act_clear">مسح</string>
+    <string name="act_save">حفظ</string>
+    <string name="act_close">إغلاق</string>
+    <string name="act_cancel">إلغاء</string>
+    <string name="act_share">مشاركة</string>
+
+    <string name="no_script">لم يتم اختيار سكربت — اضغط «السكربت ▾»</string>
+    <string name="args_hint">وسائط اختيارية، مثال: --serve --port 8088</string>
+    <string name="console_hint">المخرجات تظهر هنا.</string>
+    <string name="code_hint"># كود بايثون</string>
+
+    <string name="pick_title">اختر سكربتًا</string>
+    <string name="pick_import">استيراد ملف .py من الجهاز…</string>
+    <string name="no_scripts">لا توجد سكربتات</string>
+    <string name="import_failed">تعذر استيراد الملف</string>
+    <string name="save_failed">تعذر الحفظ</string>
+    <string name="saved">تم الحفظ</string>
+    <string name="busy">هناك تشغيل جارٍ بالفعل</string>
+    <string name="stopping">جارٍ الإيقاف…</string>
+    <string name="stop_failed">تعذر الإيقاف — أغلق التطبيق من الخلفية</string>
+    <string name="no_url">لا يوجد رابط بعد — شغّل سكربت سيرفر أولًا</string>
+    <string name="no_browser">لا يوجد تطبيق متصفح</string>
+    <string name="no_results">لا توجد ملفات نتائج بعد</string>
+    <string name="results_title">ملفات النتائج</string>
+    <string name="running_now">قيد التشغيل</string>
+    <string name="finished">انتهى</string>
+</resources>
